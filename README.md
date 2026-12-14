@@ -1,41 +1,99 @@
-## Selected work
-
 <div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=joerakesh"><img src="https://www.gitskins.com/api/section/hero?username=joerakesh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F140841318%3Fv%3D4" alt="joerakesh hero visual" /></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Joe%20Rakesh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=20" alt="Joe Rakesh header" />
 
-<p><b>Freelance developer or consultant</b></p>
+<a href="https://github.com/Joerakesh">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=520&lines=Building+small%2C+useful+things;Full+Stack+%7C+Python+%7C+TypeScript;Freelance+developer+%26+lifelong+learner" alt="Typing animation" />
+</a>
+
+<br/>
+
+[![Website](https://img.shields.io/badge/Website-joerakesh.tech-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joerakesh.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-joerakesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joerakesh/)
+[![GitHub followers](https://img.shields.io/github/followers/Joerakesh?style=for-the-badge&logo=github&color=203a43)](https://github.com/Joerakesh?tab=followers)
 
 </div>
 
-## The idea behind the work
+---
 
-> 👋 Hi there! I'm Joe, a passionate Full Stack Developer with a strong foundation in multiple programming languages and version control systems.
+## 👋 About me
 
-- 🌐 [Website](https://joerakesh.tech)
-- 👥 **7** followers · **7** following
+Hi, I'm **Joe**, a passionate Full Stack Developer with a strong foundation in multiple programming languages and version control systems. I like **small, useful work over vague claims**: practical projects that teach me something and actually run.
 
-*Small, useful work over vague claims.*
+- 🛠️ Freelance developer, also contributing with [@rocto-technologies](https://github.com/rocto-technologies) and [@JWS-Technology](https://github.com/JWS-Technology)
+- 🌱 Currently exploring containers, Linux internals and databases
+- 📍 Chennai, India
 
-## Case studies
+---
+
+## 🧰 Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,dart,kotlin,html,css,react,nextjs,nodejs,postgres,docker,linux,git,flutter,jupyter&theme=dark" alt="Tech stack" />
+
+</div>
+
+---
+
+## 🚀 Featured projects
 
 <table>
-<tr><td width="32%"><b><a href="https://github.com/Joerakesh/docker-sql-sandbox">docker-sql-sandbox</a></b></td><td>A clean, containerized Python &amp; PostgreSQL sandbox. This lab provides an isolated environment to practice SQL queries and database logic without installing a local database server. Includes Docker Compose setup and user management scripts.<br/><sub>Python · 1 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Joerakesh/systemd-sandbox">systemd-sandbox</a></b></td><td>A hands-on exploration of Linux systemd. Features a 'heartbeat' Python script and a custom service configuration to test automatic process recovery and background logging.<br/><sub>Python · 0 stars</sub></td></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐳 <a href="https://github.com/Joerakesh/docker-sql-sandbox">docker-sql-sandbox</a></h3>
+      A clean, containerized Python &amp; PostgreSQL sandbox for practicing SQL without installing a local database server. Includes Docker Compose setup and user management scripts.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/Joerakesh/systemd-sandbox">systemd-sandbox</a></h3>
+      A hands-on exploration of Linux systemd, featuring a "heartbeat" Python script and a custom service configuration to test automatic process recovery and background logging.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/Joerakesh/dataverse">dataverse</a></h3>
+      My most active project lately.
+      <br/><br/>
+      <sub>Add a one-line description here</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💎 <a href="https://github.com/Joerakesh/joerakesh-portfolio">joerakesh-portfolio</a></h3>
+      My personal portfolio, built with Next.js and a Liquid Glass styling theme.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    </td>
+  </tr>
 </table>
 
-## Creative toolkit
+---
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) `Jupyter Notebook` ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+## 📈 GitHub stats
 
-## Make something memorable
+<div align="center">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=joerakesh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F140841318%3Fv%3D4" alt="joerakesh social visual" />
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Joerakesh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joerakesh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
-<a href="https://github.com/joerakesh">GitHub</a> · <a href="https://joerakesh.tech">Website</a>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Joerakesh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<p align="center"><sub>Joe Rakesh · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=joerakesh">GitSkins</a></sub></p>
+</div>
+
+---
+
+## 🤝 Let's connect
+
+<div align="center">
+
+I'm open to freelance work and collaborations. Reach out through my [website](https://joerakesh.tech) or [LinkedIn](https://www.linkedin.com/in/joerakesh/).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="Footer" />
+
+</div>
